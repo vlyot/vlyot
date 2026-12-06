@@ -2,8 +2,6 @@
 
 Software and AI engineer building full-stack and LLM systems on AWS and self-hosted infrastructure. I like taking inspiration from daily life and the things I read or come across.
 
-🌐 [Portfolio](https://vlyot.github.io/portfolio/)
-
 ## What I'm working on
 - Side projects in my free time
 - iOS Swift development
