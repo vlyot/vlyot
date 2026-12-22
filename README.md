@@ -1,11 +1,13 @@
 # About Me
 
-Software and AI engineer building full-stack and LLM systems on AWS and self-hosted infrastructure. I like taking inspiration from daily life and the things I read or come across.
+I like taking inspiration from daily life and the things I read or come across.
+
 
 ## What I'm working on
 - Side projects in my free time
-- iOS Swift development
-- Machine learning and LLM systems
+- Swift development
+- Machine learning and LLM stuff
+- Game Development
 - Open source and community collaborations
 
 ## Background
@@ -13,6 +15,9 @@ Software and AI engineer building full-stack and LLM systems on AWS and self-hos
 - Deep Learning and Machine Learning specialisations (DeepLearning.AI, Stanford)
 - Day-to-day stack: Python, TypeScript, Go, Rust, Docker, PostgreSQL
 
+Outside of genuine hobby/passion projects, everytime i update my apps/games or make new ones i always tell myself this is the most dumbest update i have ever made so far before proceeding to prove myself wrong and make an even more dumber update and proceed to continue in this endless loop of impressing the myself with an even more dumb update
+
+—-
 # 💻 Tech Stack:
 ## Programming Languages
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
